@@ -492,7 +492,7 @@ app.patch('/api/classes/:classId/students/reorder', requireAdmin, async (req, re
   }
   try {
     const classesColl = db.getClassesCollection();
-    const cls = await classesColl.findOne({ id: classId });
+    const cls = await classesColl.findOne({ id: classId }, { projection: { students: 1 } });
     if (!cls) return res.status(404).json({ error: 'Không tìm thấy lớp.' });
 
     // Sắp xếp lại mảng students theo thứ tự studentIds
@@ -608,7 +608,7 @@ app.patch('/api/classes/:classId/students/bulk-codes', requireAdmin, async (req,
 
   try {
     const classesColl = db.getClassesCollection();
-    const cls = await classesColl.findOne({ id: classId });
+    const cls = await classesColl.findOne({ id: classId }, { projection: { students: 1 } });
     if (!cls) return res.status(404).json({ error: 'Không tìm thấy lớp.' });
 
     const updateMap = new Map();
@@ -654,7 +654,7 @@ app.patch('/api/classes/:classId/students/:studentId', requireAdmin, async (req,
   
   try {
     const classesColl = db.getClassesCollection();
-    const cls = await classesColl.findOne({ id: classId });
+    const cls = await classesColl.findOne({ id: classId }, { projection: { students: 1 } });
     if (!cls) return res.status(404).json({ error: 'Không tìm thấy lớp.' });
     
     const student = cls.students.find(s => s.id === studentId);
@@ -750,7 +750,7 @@ app.post('/api/classes/:classId/students/:studentId/verify-password', async (req
 
   try {
     const classesColl = db.getClassesCollection();
-    const cls = await classesColl.findOne({ id: classId });
+    const cls = await classesColl.findOne({ id: classId }, { projection: { students: 1 } });
     if (!cls) return res.status(404).json({ error: 'Không tìm thấy lớp.' });
 
     const student = cls.students.find(s => s.id === studentId);
@@ -843,7 +843,7 @@ app.post('/api/classes/:classId/students/:studentId/redeem-hs1', async (req, res
     }
 
     const classesColl = db.getClassesCollection();
-    const cls = await classesColl.findOne({ id: classId });
+    const cls = await classesColl.findOne({ id: classId }, { projection: { students: 1 } });
     if (!cls) return res.status(404).json({ error: 'Không tìm thấy lớp.' });
 
     const student = cls.students.find(s => s.id === studentId);
@@ -932,14 +932,18 @@ app.post('/api/classes/:classId/students/:studentId/redeem-hs1', async (req, res
     };
 
     await classesColl.updateOne(
-      { id: classId },
+      { id: classId, 'students.id': studentId },
       { 
-        $set: { students: cls.students },
+        $set: {
+          'students.$.points': student.points,
+          'students.$.grades': student.grades
+        },
         $push: { history: historyEntry }
       }
     );
 
-    broadcast({ type: 'DATA_CHANGED' });
+    const senderClientId = req.headers['x-client-id'] || null;
+    broadcast({ type: 'DATA_CHANGED' }, senderClientId);
     res.json({ success: true, points: student.points, grades: student.grades, historyEntry });
   } catch (err) {
     console.error('Redeem error:', err);
@@ -980,7 +984,7 @@ app.post('/api/classes/:classId/import-grades', requireAdmin, async (req, res) =
 
   try {
     const classesColl = db.getClassesCollection();
-    const cls = await classesColl.findOne({ id: classId });
+    const cls = await classesColl.findOne({ id: classId }, { projection: { students: 1 } });
     if (!cls) return res.status(404).json({ error: 'Không tìm thấy lớp.' });
 
     let updated = 0;
@@ -1049,13 +1053,17 @@ app.patch('/api/classes/:classId/students/:studentId/points', requireAdmin, asyn
     };
 
     // Dùng $inc nguyên tử để chống Race Condition khi cộng điểm dồn dập
+    // Dùng projection chỉ lấy đúng học sinh vừa cập nhật (tránh tải toàn bộ ảnh/history từ MongoDB)
     const result = await classesColl.findOneAndUpdate(
       { id: classId, 'students.id': studentId },
       { 
         $inc: { 'students.$.points': change },
         $push: { history: historyEntry }
       },
-      { returnDocument: 'after' }
+      {
+        returnDocument: 'after',
+        projection: { students: { $elemMatch: { id: studentId } } }
+      }
     );
 
     // Support cả MongoDB driver v3 (result.value) và v4/v5 (result trực tiếp)
@@ -1071,7 +1079,7 @@ app.patch('/api/classes/:classId/students/:studentId/points', requireAdmin, asyn
     // Giúp loại bỏ hoàn toàn hiện tượng nghẽn tải lại dữ liệu vòng lặp
     const senderClientId = req.headers['x-client-id'] || null;
     broadcast({ type: 'DATA_CHANGED' }, senderClientId);
-    res.json({ id: studentId, points: finalPoints });
+    res.json({ id: studentId, points: finalPoints, historyEntry });
   } catch (err) {
     res.status(500).json({ error: 'Lỗi server: ' + err.message });
   }

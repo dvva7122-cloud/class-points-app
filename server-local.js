@@ -206,7 +206,7 @@ app.patch('/api/classes/:cid/students/:sid/points', requireAdmin, (req, res) => 
     ts: Date.now()
   };
   cls.history.push(historyEntry);
-  saveLocal(); res.json({ id:req.params.sid, points:stu.points });
+  saveLocal(); res.json({ id:req.params.sid, points:stu.points, historyEntry });
 });
 
 app.post('/api/classes/:cid/students/:sid/redeem-hs1', async (req, res) => {
