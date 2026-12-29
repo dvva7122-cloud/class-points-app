@@ -616,7 +616,8 @@ function showRedeemHs1Modal(classId, student, grades, points, studentPassword, o
                 if (!cls.history) cls.history = [];
                 cls.history.push(res.historyEntry);
               }
-              renderHistoryPanel(classId);
+              updateCrowns(cls);
+              scheduleRenderHistoryPanel(classId);
             }
 
             onSuccess(res.grades, res.points);
@@ -896,6 +897,11 @@ function applyTheme() {
   document.querySelectorAll('.theme-option').forEach(opt => {
     opt.classList.toggle('selected', opt.dataset.theme === themeState.name);
   });
+
+  // Nếu rời khỏi giao diện Tết thì gỡ ngay biểu cảm Tết (nếu đang hiển thị)
+  if (themeState.name !== 'tet' && typeof window.resetMascotTetReaction === 'function') {
+    window.resetMascotTetReaction();
+  }
 }
 
 // ─── Render helpers (dùng createElement thay vì innerHTML để chống XSS) ──
@@ -2462,6 +2468,9 @@ function renderStudentCard(student, classId, maxPts) {
   absLayer.appendChild(delBtn);
   card.appendChild(absLayer);
 
+  // Huy hiệu Chuỗi (Streak) góc phải trên của thẻ học sinh
+  updateStudentStreakDOM(card, student.streak);
+
   // Tầng 1: Khu vực Biểu tượng
   const iconsContainer = createEl('div', { className: 'icons-container student-icons-container' });
   if (isTop) {
@@ -2560,7 +2569,22 @@ function renderStudentCard(student, classId, maxPts) {
 
 // ─── Optimistic points update với Debounce ────────────────────────────────
 // Lưu thay đổi điểm đang chờ gửi (chưa sync với server)
-const pendingPointsChange = {}; // { studentId: { classId, change, timer } }
+const pendingPointsChange = {}; // { studentId: { classId, accumulated, timer, historyEntry } }
+const pointsRequestSeq = {};    // { studentId: number } chống response cũ ghi đè thao tác mới
+let _historyDirty = false;
+let _historyRenderTimer = null;
+
+function scheduleRenderHistoryPanel(classId) {
+  const panel = document.getElementById('history-panel');
+  if (panel && panel.classList.contains('minimized')) {
+    _historyDirty = true;
+    return;
+  }
+  clearTimeout(_historyRenderTimer);
+  _historyRenderTimer = setTimeout(() => {
+    renderHistoryPanel(classId);
+  }, 100);
+}
 
 // ─── Lịch sử điểm (Server-synced) ────────────────────────────────────────
 
@@ -2596,7 +2620,7 @@ function saveToHistory(classId, studentName, change, studentId = null, pendingOb
         if (idx !== -1) cls.history.splice(idx, 1);
         pendingObj.historyEntry = null;
       }
-      renderHistoryPanel(classId);
+      scheduleRenderHistoryPanel(classId);
       return;
     }
 
@@ -2628,10 +2652,17 @@ function saveToHistory(classId, studentName, change, studentId = null, pendingOb
     });
   }
 
-  renderHistoryPanel(classId);
+  scheduleRenderHistoryPanel(classId);
 }
 
 function renderHistoryPanel(classId) {
+  const panel = document.getElementById('history-panel');
+  if (panel && panel.classList.contains('minimized')) {
+    _historyDirty = true;
+    return;
+  }
+  _historyDirty = false;
+
   const content = document.getElementById('history-content');
   const listEl = document.getElementById('history-list');
   const searchInput = document.getElementById('history-search-input');
@@ -2673,10 +2704,9 @@ function renderHistoryPanel(classId) {
   // Sắp xếp giảm dần (mới nhất lên trên)
   entries.sort((a, b) => b.ts - a.ts);
 
-  listEl.innerHTML = '';
-
   const isFiltered = query || dateVal || (typeVal !== 'all');
   if (entries.length === 0) {
+    listEl.innerHTML = '';
     const empty = document.createElement('div');
     empty.className = 'history-empty';
     empty.textContent = isFiltered ? 'Không tìm thấy kết quả phù hợp.' : 'Chưa có thay đổi điểm nào.';
@@ -2692,6 +2722,7 @@ function renderHistoryPanel(classId) {
     groups[dateStr].push(e);
   });
 
+  const frag = document.createDocumentFragment();
   Object.keys(groups).forEach(date => {
     const group = document.createElement('div');
     group.className = 'history-date-group';
@@ -2775,8 +2806,10 @@ function renderHistoryPanel(classId) {
       group.appendChild(row);
     });
 
-    listEl.appendChild(group);
+    frag.appendChild(group);
   });
+
+  listEl.replaceChildren(frag);
 }
 
 async function doEditHistoryReason(classId, historyId, reason) {
@@ -2827,11 +2860,15 @@ function doUpdatePoints(classId, studentId, change) {
   student.points = student.points + change;
   const display = document.getElementById(`points-${studentId}`);
   if (display) {
-    display.querySelector('.point-val').textContent = student.points;
+    const valSpan = display.querySelector('.point-val');
+    if (valSpan) valSpan.textContent = student.points;
     const emojiSpan = display.querySelector('.orange-emoji');
-    if (emojiSpan) emojiSpan.textContent = student.points < 0 ? '🍄' : '🍊';
+    const targetEmoji = student.points < 0 ? '🍄' : '🍊';
+    if (emojiSpan && emojiSpan.textContent !== targetEmoji) emojiSpan.textContent = targetEmoji;
     display.classList.remove('pop');
-    requestAnimationFrame(() => {
+    if (display._popRafId) cancelAnimationFrame(display._popRafId);
+    display._popRafId = requestAnimationFrame(() => {
+      display._popRafId = null;
       display.classList.add('pop');
     });
   }
@@ -2847,38 +2884,104 @@ function doUpdatePoints(classId, studentId, change) {
     pendingPointsChange[studentId] = {
       classId,
       accumulated: 0,
+      baseStreak: (typeof student.streak === 'number' && student.streak > 0) ? student.streak : 0,
       timer: null,
       historyEntry: null
     };
   }
-  pendingPointsChange[studentId].accumulated += change;
+  const pendingRef = pendingPointsChange[studentId];
+  pendingRef.accumulated += change;
+
+  // Cập nhật preview chuỗi trên thẻ (cộng liên tiếp trong đợt tính là +1; trừ -> reset về 0)
+  if (pendingRef.accumulated > 0) {
+    student.streak = pendingRef.baseStreak + 1;
+  } else if (pendingRef.accumulated < 0) {
+    student.streak = 0;
+  } else {
+    student.streak = pendingRef.baseStreak;
+  }
+  if (cardEl) updateStudentStreakDOM(cardEl, student.streak);
 
   // Tự động gộp lịch sử điểm theo đợt bấm liên tiếp (+ rồi + tự thành +2)
-  saveToHistory(classId, student.name, change, studentId, pendingPointsChange[studentId]);
+  saveToHistory(classId, student.name, change, studentId, pendingRef);
 
   // 3. Debounce tối ưu: 350ms (vừa gộp nhanh vừa phản hồi mượt mà lên server)
-  clearTimeout(pendingPointsChange[studentId].timer);
-  pendingPointsChange[studentId].timer = setTimeout(async () => {
+  clearTimeout(pendingRef.timer);
+  pendingRef.timer = setTimeout(async () => {
     const pending = pendingPointsChange[studentId];
-    if (!pending || pending.accumulated === 0) return;
+    if (!pending) return;
+    if (pending.accumulated === 0) {
+      delete pendingPointsChange[studentId];
+      return;
+    }
 
     const totalChange = pending.accumulated;
+    const optHistoryEntry = pending.historyEntry;
     delete pendingPointsChange[studentId]; // xóa khỏi hàng chờ
+
+    const reqSeq = (pointsRequestSeq[studentId] || 0) + 1;
+    pointsRequestSeq[studentId] = reqSeq;
 
     try {
       const res = await api('PATCH', `/api/classes/${classId}/students/${studentId}/points`, { 
         change: totalChange,
         studentName: student.name 
       });
-      // Đồng bộ lại điểm chính xác từ server (phòng trường hợp lệch)
-      const s = cls && cls.students.find(s => s.id === studentId);
-      if (s && typeof res.points === 'number' && res.points !== s.points) {
-        s.points = res.points;
-        const d = document.getElementById(`points-${studentId}`);
-        if (d) d.querySelector('.point-val').textContent = res.points;
+
+      // Cập nhật historyId thật từ server để có thể sửa lý do ngay
+      if (optHistoryEntry && res.historyEntry && res.historyEntry.historyId) {
+        optHistoryEntry.historyId = res.historyEntry.historyId;
+        optHistoryEntry.ts = res.historyEntry.ts;
       }
-      // Cập nhật crown trực tiếp trên DOM mà không vẽ lại cả trang (chống nháy)
-      updateCrowns(cls);
+      if (res.bonusHistoryEntry && cls) {
+        if (!cls.history) cls.history = [];
+        cls.history.push(res.bonusHistoryEntry);
+      }
+      if ((optHistoryEntry && res.historyEntry) || res.bonusHistoryEntry) {
+        scheduleRenderHistoryPanel(classId);
+      }
+
+      // Chỉ đồng bộ điểm & chuỗi từ response nếu đây là request mới nhất VÀ không có bấm mới đang chờ
+      if (pointsRequestSeq[studentId] === reqSeq && !pendingPointsChange[studentId]) {
+        const s = cls && cls.students.find(s => s.id === studentId);
+        if (s) {
+          if (typeof res.streak === 'number') s.streak = res.streak;
+          if (typeof res.points === 'number' && res.points !== s.points) {
+            s.points = res.points;
+            const d = document.getElementById(`points-${studentId}`);
+            if (d) {
+              const pv = d.querySelector('.point-val');
+              if (pv) pv.textContent = res.points;
+              if (res.streakBonus > 0) {
+                d.classList.remove('pop');
+                requestAnimationFrame(() => d.classList.add('pop'));
+              }
+            }
+          }
+        }
+        // Cập nhật crown & streak badge trực tiếp trên DOM mà không vẽ lại cả trang (chống nháy)
+        updateCrowns(cls);
+
+        // Cập nhật bảng điểm tổng hợp nếu đang mở
+        const masterModal = document.getElementById('admin-grades-modal');
+        if (masterModal && masterModal.classList.contains('show')) {
+          if (res.streakBonus > 0) {
+            renderMasterTable();
+          } else {
+            const masterRow = masterModal.querySelector(`tr[data-student-id="${studentId}"]`);
+            if (masterRow && s) {
+              const mPts = masterRow.querySelector('.pts-text-display');
+              if (mPts) mPts.textContent = `${s.points || 0} 🍊`;
+              const mStreak = masterRow.querySelector('.master-streak-pill');
+              setStreakElementState(mStreak, s.streak);
+            }
+          }
+        }
+      }
+
+      if (typeof res.streakBonus === 'number' && res.streakBonus > 0) {
+        showSuccess(`🔥 Chúc mừng ${student.name} đạt chuỗi x${res.streak}! Thưởng thêm +${res.streakBonus} 🍊`);
+      }
     } catch (err) {
       if (err.message !== 'Unauthorized') {
         showError('Lỗi cập nhật điểm: ' + err.message);
@@ -2890,9 +2993,65 @@ function doUpdatePoints(classId, studentId, change) {
   }, 350);
 }
 
+// Helper trả về tên class tier theo số chuỗi
+function getStreakTierClass(val) {
+  if (val >= 50) return ' tier-50';
+  if (val >= 40) return ' tier-40';
+  if (val >= 30) return ' tier-30';
+  if (val >= 20) return ' tier-20';
+  if (val >= 10) return ' tier-10';
+  return '';
+}
+
+// Helper áp class tier màu cho badge/pill chuỗi (1-9: mặc định, 10-19, 20-29, 30-39, 40-49, 50+)
+function applyStreakTierClasses(el, val) {
+  if (!el) return;
+  el.classList.toggle('tier-10', val >= 10 && val < 20);
+  el.classList.toggle('tier-20', val >= 20 && val < 30);
+  el.classList.toggle('tier-30', val >= 30 && val < 40);
+  el.classList.toggle('tier-40', val >= 40 && val < 50);
+  el.classList.toggle('tier-50', val >= 50);
+}
+
+// Cập nhật nội dung & tier cho badge/pill chuỗi mà không khởi động lại animation ngọn lửa
+function setStreakElementState(el, streak) {
+  if (!el) return;
+  const val = (typeof streak === 'number' && streak > 0) ? streak : 0;
+  if (val <= 0) {
+    el.style.display = 'none';
+    return;
+  }
+  el.style.display = 'inline-flex';
+  let fireSpan = el.querySelector('.streak-fire');
+  let countSpan = el.querySelector('.streak-count');
+  if (!fireSpan || !countSpan) {
+    el.innerHTML = '<span class="streak-fire">🔥</span><span class="streak-count"></span>';
+    countSpan = el.querySelector('.streak-count');
+  }
+  const countText = `x${val}`;
+  if (countSpan.textContent !== countText) countSpan.textContent = countText;
+  applyStreakTierClasses(el, val);
+}
+
+// Cập nhật badge chuỗi 🔥 xN ở góc phải trên của thẻ học sinh
+function updateStudentStreakDOM(card, streak) {
+  if (!card) return;
+  const val = (typeof streak === 'number' && streak > 0) ? streak : 0;
+  let badge = card.querySelector('.streak-badge');
+  if (val <= 0) {
+    if (badge) badge.style.display = 'none';
+    return;
+  }
+  if (!badge) {
+    badge = createEl('div', { className: 'streak-badge', title: 'Chuỗi cộng điểm liên tiếp' });
+    card.appendChild(badge);
+  }
+  setStreakElementState(badge, val);
+}
+
 // Cập nhật biểu tượng vương miện và hiệu ứng card mà KHÔNG làm nháy trang (No DOM rebuild)
 function updateCrowns(cls) {
-  if (!cls || !cls.students) return;
+  if (!cls || !cls.students || cls.students.length === 0) return;
   const allPts = cls.students.map(s => s.points);
   const maxPts = Math.max(...allPts);
   const allSame = allPts.every(p => p === allPts[0]);
@@ -2903,27 +3062,29 @@ function updateCrowns(cls) {
     if (!card) return;
     const isTop = effectiveMax > 0 && s.points === effectiveMax;
     
-    // Highlight top student card
-    if (isTop) {
-      card.classList.add('is-top');
-    } else {
-      card.classList.remove('is-top');
+    // Highlight top student card (chỉ thay đổi khi khác trạng thái)
+    if (isTop !== card.classList.contains('is-top')) {
+      card.classList.toggle('is-top', isTop);
     }
 
     // Toggle is-negative class
-    if (s.points < 0) {
-      card.classList.add('is-negative');
-    } else {
-      card.classList.remove('is-negative');
+    const isNeg = s.points < 0;
+    if (isNeg !== card.classList.contains('is-negative')) {
+      card.classList.toggle('is-negative', isNeg);
     }
 
     // Cập nhật emoji: âm → nấm, dương → cam
     const emojiSpan = card.querySelector('.orange-emoji');
-    if (emojiSpan) emojiSpan.textContent = s.points < 0 ? '🍄' : '🍊';
+    const targetEmoji = isNeg ? '🍄' : '🍊';
+    if (emojiSpan && emojiSpan.textContent !== targetEmoji) emojiSpan.textContent = targetEmoji;
 
     // Cập nhật số điểm hiển thị
     const pointVal = card.querySelector('.point-val');
-    if (pointVal) pointVal.textContent = String(s.points);
+    const ptsStr = String(s.points);
+    if (pointVal && pointVal.textContent !== ptsStr) pointVal.textContent = ptsStr;
+
+    // Cập nhật badge chuỗi 🔥 xN
+    updateStudentStreakDOM(card, s.streak);
 
     // Toggle crown icon in icons container
     const iconsContainer = card.querySelector('.student-icons-container');
@@ -3777,9 +3938,12 @@ function openAdminGradesModal() {
 
     filteredStudents.forEach((student, idx) => {
       const tr = document.createElement('tr');
+      tr.dataset.studentId = student.id;
 
       // 1. Info Cell
       const tdInfo = document.createElement('td');
+      const curStreak = (typeof student.streak === 'number' && student.streak > 0) ? student.streak : 0;
+      const tierCls = getStreakTierClass(curStreak);
       tdInfo.innerHTML = `
         <div class="admin-master-student-info" style="display: flex; align-items: center; gap: 8px;">
           <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 22px;">
@@ -3788,7 +3952,7 @@ function openAdminGradesModal() {
             <button class="btn-master-move-down" title="Đẩy học sinh xuống dưới" style="border:none; background:none; cursor:pointer; color:#94a3b8; font-size:11px; padding:0; line-height:1; ${idx === filteredStudents.length - 1 ? 'visibility:hidden;' : ''}"><i class="fa-solid fa-chevron-down"></i></button>
           </div>
           <div>
-            <div style="font-weight: 800; color: #1e293b; cursor: pointer;" title="Bấm để xem chi tiết học sinh">${student.name}</div>
+            <div style="font-weight: 800; color: #1e293b; cursor: pointer;" title="Bấm để xem chi tiết học sinh">${student.name}<span class="master-streak-pill${tierCls}" style="${curStreak > 0 ? '' : 'display:none;'}"><span class="streak-fire">🔥</span><span class="streak-count">x${curStreak}</span></span></div>
             ${student.code ? `<div style="font-size: 0.72rem; color: #64748b;">Mã: ${student.code}</div>` : ''}
           </div>
         </div>
@@ -3830,19 +3994,34 @@ function openAdminGradesModal() {
           <button class="admin-master-pts-btn btn-plus-pts" title="Cộng 1 điểm 🍊">+</button>
         </div>
       `;
-      tdPoints.querySelector('.btn-minus-pts').onclick = async (e) => {
-        e.stopPropagation();
-        await doUpdatePoints(cls.id, student.id, -1);
-        renderMasterTable();
+      const ptsDisplay = tdPoints.querySelector('.pts-text-display');
+      const streakPill = tr.querySelector('.master-streak-pill');
+      const updateMasterPtsCell = (oldPts) => {
+        const newPts = student.points || 0;
+        if (streakPill) {
+          setStreakElementState(streakPill, student.streak);
+        }
+        if ((oldPts > 0) !== (newPts > 0)) {
+          // Chỉ vẽ lại bảng khi trạng thái >0 thay đổi (để ẩn/hiện nút +🍊 ở các ô HS1)
+          renderMasterTable();
+        } else if (ptsDisplay) {
+          ptsDisplay.textContent = `${newPts} 🍊`;
+        }
       };
-      tdPoints.querySelector('.btn-plus-pts').onclick = async (e) => {
+      tdPoints.querySelector('.btn-minus-pts').onclick = (e) => {
         e.stopPropagation();
-        await doUpdatePoints(cls.id, student.id, 1);
-        renderMasterTable();
+        const oldPts = student.points || 0;
+        doUpdatePoints(cls.id, student.id, -1);
+        updateMasterPtsCell(oldPts);
+      };
+      tdPoints.querySelector('.btn-plus-pts').onclick = (e) => {
+        e.stopPropagation();
+        const oldPts = student.points || 0;
+        doUpdatePoints(cls.id, student.id, 1);
+        updateMasterPtsCell(oldPts);
       };
 
       // Click trực tiếp vào số điểm để sửa bằng cách gõ số
-      const ptsDisplay = tdPoints.querySelector('.pts-text-display');
       if (ptsDisplay) {
         ptsDisplay.onclick = (e) => {
           e.stopPropagation();
@@ -4207,7 +4386,11 @@ function setupListeners() {
   
   // History panel collapse
   document.getElementById('history-header').addEventListener('click', () => {
-    document.getElementById('history-panel').classList.toggle('minimized');
+    const panel = document.getElementById('history-panel');
+    panel.classList.toggle('minimized');
+    if (!panel.classList.contains('minimized') && _historyDirty && currentClassId) {
+      renderHistoryPanel(currentClassId);
+    }
   });
 
   // Theme Modal
@@ -6005,14 +6188,24 @@ function renderSeatingChart(cls) {
     }
   }
 
+  // ── Cache toạ độ tâm mascot để tránh gọi getBoundingClientRect() mỗi frame ──
+  let mascotCenterX = 94;
+  let mascotCenterY = window.innerHeight - 48;
+  function updateMascotBounds() {
+    const rect = container.getBoundingClientRect();
+    if (rect.width > 0 && rect.height > 0) {
+      mascotCenterX = rect.left + rect.width / 2;
+      mascotCenterY = rect.top + rect.height / 2;
+    }
+  }
+  updateMascotBounds();
+  window.addEventListener('resize', updateMascotBounds, { passive: true });
+
   // ── Vòng lặp animation chính (rAF loop) ─────────────────────────────────
   function tick() {
     if (!isReacting) {
-      const rect = container.getBoundingClientRect();
-      const cx   = rect.left + rect.width  / 2;
-      const cy   = rect.top  + rect.height / 2;
-      const dx   = mouseX - cx;
-      const dy   = mouseY - cy;
+      const dx   = mouseX - mascotCenterX;
+      const dy   = mouseY - mascotCenterY;
       const dist = Math.sqrt(dx * dx + dy * dy);
 
       if (dist > 18) {
@@ -6058,9 +6251,25 @@ function renderSeatingChart(cls) {
   }, { passive: true });
 
   // ── Xử lý Biểu cảm Mascot (Cộng -> Quả cam trên đầu 🍊, Trừ -> Tức giận 😡) ──────
+  let reactRafId = null;
+  window.resetMascotTetReaction = function() {
+    if (sprite.classList.contains('mascot-click-tet')) {
+      if (reactTimeout) clearTimeout(reactTimeout);
+      isReacting  = false;
+      lastLookKey = '';
+      container.classList.remove('mascot-reacting');
+      applyLookFrame(currentLookRow, currentLookCol);
+    }
+  };
+
   window.triggerMascotReaction = function(type) {
     if (reactTimeout) clearTimeout(reactTimeout);
+    if (reactRafId) {
+      cancelAnimationFrame(reactRafId);
+      reactRafId = null;
+    }
 
+    const isTetTheme = document.body.classList.contains('theme-tet');
     let clickClass = 'mascot-click-2';
     let row = 0, col = 2; // Default 'plus': Quả cam trên đầu 🍊 (sheet 2, row 0, col 2)
 
@@ -6069,13 +6278,21 @@ function renderSeatingChart(cls) {
       row = 1;
       col = 0; // 'minus': Tức giận 😡 (sheet 2, row 1, col 0)
     } else if (type === 'plus') {
-      clickClass = 'mascot-click-2';
-      row = 0;
-      col = 2; // 'plus': Quả cam trên đầu 🍊 (sheet 2, row 0, col 2)
+      if (isTetTheme) {
+        clickClass = 'mascot-click-tet';
+        row = 0;
+        col = 0; // 'plus' giao diện Tết: Quả quýt/cam Tết trên đầu 🍊✨
+      } else {
+        clickClass = 'mascot-click-2';
+        row = 0;
+        col = 2; // 'plus' thường: Quả cam trên đầu 🍊 (sheet 2, row 0, col 2)
+      }
     } else {
-      // 'random': Ngẫu nhiên 1 trong 18 biểu cảm
-      const useSheet2 = Math.random() < 0.5;
-      clickClass = useSheet2 ? 'mascot-click-2' : 'mascot-click';
+      // 'random': Giao diện Tết có thêm 9 biểu cảm Tết (tổng 27); giao diện khác chỉ 18 biểu cảm thường
+      const sheets = isTetTheme
+        ? ['mascot-click', 'mascot-click-2', 'mascot-click-tet']
+        : ['mascot-click', 'mascot-click-2'];
+      clickClass = sheets[Math.floor(Math.random() * sheets.length)];
       const frame = CLICK_FRAMES[Math.floor(Math.random() * CLICK_FRAMES.length)];
       row = frame[0];
       col = frame[1];
@@ -6085,8 +6302,11 @@ function renderSeatingChart(cls) {
     isReacting = true;
 
     container.classList.remove('mascot-reacting');
-    void container.offsetWidth;     // Force reflow
-    container.classList.add('mascot-reacting');
+    // Dùng requestAnimationFrame thay cho void offsetWidth để tránh ép reflow toàn trang
+    reactRafId = requestAnimationFrame(() => {
+      reactRafId = null;
+      container.classList.add('mascot-reacting');
+    });
 
     reactTimeout = setTimeout(function() {
       isReacting  = false;

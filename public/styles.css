@@ -714,6 +714,141 @@ body.theme-christmas .student-card.with-frame {
     display: inline-block;
 }
 
+/* ─── Huy hiệu Chuỗi (Streak) góc phải trên của thẻ học sinh ─── */
+/* Mốc 1–9 (Màu 1): Gradient Xanh lá (Lá sáng → Ngọc) */
+.streak-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 6;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #fff;
+    background: linear-gradient(135deg, #4ade80 0%, #10b981 52%, #0d9488 100%);
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    box-shadow: 0 3px 10px rgba(16, 185, 129, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+    pointer-events: none;
+    user-select: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.master-streak-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    margin-left: 4px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #fff;
+    background: linear-gradient(135deg, #4ade80 0%, #10b981 52%, #0d9488 100%);
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    box-shadow: 0 2px 6px rgba(16, 185, 129, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+    vertical-align: middle;
+}
+
+/* Mốc 10–19 (Màu 2): Gradient Xanh dương (Trời sáng → Dương → Chàm) */
+.streak-badge.tier-10,
+.master-streak-pill.tier-10 {
+    color: #fff;
+    background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 52%, #4f46e5 100%);
+    border-color: rgba(255, 255, 255, 0.38);
+    box-shadow: 0 3px 12px rgba(59, 130, 246, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* Mốc 20–29 (Màu 3): Gradient Cam (Vàng hổ phách → Cam → Đỏ) */
+.streak-badge.tier-20,
+.master-streak-pill.tier-20 {
+    color: #fff;
+    background: linear-gradient(135deg, #fbbf24 0%, #f97316 50%, #ef4444 100%);
+    border-color: rgba(255, 255, 255, 0.38);
+    box-shadow: 0 3px 12px rgba(249, 115, 22, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* Mốc 30–39 (Màu 4): Gradient Tím (Tím sáng → Tím đậm → Hồng) */
+.streak-badge.tier-30,
+.master-streak-pill.tier-30 {
+    color: #fff;
+    background: linear-gradient(135deg, #c084fc 0%, #8b5cf6 50%, #ec4899 100%);
+    border-color: rgba(255, 255, 255, 0.42);
+    box-shadow: 0 3px 14px rgba(139, 92, 246, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+}
+
+/* Mốc 40–49 (Màu 5): Gradient Vàng Kim Hoàng Gia (Vàng sáng → Vàng hổ phách → Đồng ánh kim) */
+.streak-badge.tier-40,
+.master-streak-pill.tier-40 {
+    color: #fff;
+    background: linear-gradient(135deg, #fde047 0%, #f59e0b 50%, #b45309 100%);
+    border-color: rgba(254, 240, 138, 0.72);
+    box-shadow: 0 3px 14px rgba(245, 158, 11, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32);
+}
+
+/* Mốc 50+ (Màu 6): Gradient Cầu Vồng Huyền Thoại chuyển sắc lấp lánh */
+.streak-badge.tier-50,
+.master-streak-pill.tier-50 {
+    color: #fff;
+    background: linear-gradient(135deg, #06b6d4 0%, #6366f1 33%, #ec4899 66%, #f59e0b 100%);
+    background-size: 200% 200%;
+    animation: streakRainbow 3.2s ease infinite;
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 4px 16px rgba(236, 72, 153, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+}
+
+@keyframes streakRainbow {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Ẩn badge chuỗi khi bật chế độ chỉnh sửa để tránh che nút xóa ở góc phải trên */
+body.is-editing .streak-badge {
+    display: none !important;
+}
+
+/* Hiệu ứng ngọn lửa bập bùng cho icon 🔥 (GPU transform, không gây reflow) */
+.streak-fire {
+    display: inline-block;
+    transform-origin: bottom center;
+    animation: streakFlame 1.25s ease-in-out infinite;
+    filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.55));
+}
+
+.tier-20 .streak-fire {
+    animation-duration: 1.05s;
+}
+
+.tier-30 .streak-fire,
+.tier-40 .streak-fire,
+.tier-50 .streak-fire {
+    animation: streakFlameHot 0.9s ease-in-out infinite;
+    filter: drop-shadow(0 0 5px rgba(253, 224, 71, 0.85));
+}
+
+@keyframes streakFlame {
+    0%, 100% { transform: translateY(0) scale(1) rotate(-3deg); }
+    25%      { transform: translateY(-1px) scale(1.10, 1.15) rotate(3deg); }
+    50%      { transform: translateY(-1.5px) scale(1.04, 1.18) rotate(-2deg); }
+    75%      { transform: translateY(-0.5px) scale(1.12, 1.08) rotate(4deg); }
+}
+
+@keyframes streakFlameHot {
+    0%, 100% { transform: translateY(0) scale(1.04) rotate(-4deg); }
+    30%      { transform: translateY(-2px) scale(1.16, 1.24) rotate(5deg); }
+    60%      { transform: translateY(-1px) scale(1.08, 1.18) rotate(-4deg); }
+    80%      { transform: translateY(-2px) scale(1.18, 1.22) rotate(3deg); }
+}
+
 .absolute-buttons {
     position: absolute;
     top: 12px;
@@ -4851,17 +4986,20 @@ body.theme-halloween .redeem-max-card .max-text {
     image-rendering: auto;
 }
 
-/* ─── Sprite "hướng chuột" ─── */
+/* ─── Sprite "hướng chuột" (WebP tối ưu ~51KB) ─── */
 .mascot-sprite.mascot-look {
-    background-image: url('huong%20chuot.png');
+    background-image: url('huong%20chuot.webp');
 }
 
-/* ─── Sprite "click chuột (Bộ 1 & Bộ 2)" ─── */
+/* ─── Sprite "click chuột" (Bộ 1, Bộ 2 & Bộ Tết chỉ tải khi dùng theme Tết) ─── */
 .mascot-sprite.mascot-click {
-    background-image: url('click%20chuot.png');
+    background-image: url('click%20chuot.webp');
 }
 .mascot-sprite.mascot-click-2 {
-    background-image: url('click%20chuot_2.png');
+    background-image: url('click%20chuot_2.webp');
+}
+.mascot-sprite.mascot-click-tet {
+    background-image: url('click%20chuot_tet.webp');
 }
 
 /* ─── Mapping vị trí sprite hướng (3×3, mỗi cell 140px) ─── */
