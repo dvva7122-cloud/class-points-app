@@ -6288,11 +6288,13 @@ function renderSeatingChart(cls) {
         col = 2; // 'plus' thường: Quả cam trên đầu 🍊 (sheet 2, row 0, col 2)
       }
     } else {
-      // 'random': Giao diện Tết có thêm 9 biểu cảm Tết (tổng 27); giao diện khác chỉ 18 biểu cảm thường
-      const sheets = isTetTheme
-        ? ['mascot-click', 'mascot-click-2', 'mascot-click-tet']
-        : ['mascot-click', 'mascot-click-2'];
-      clickClass = sheets[Math.floor(Math.random() * sheets.length)];
+      // 'random': Giao diện Tết CHỈ dùng 9 biểu cảm Tết; giao diện khác dùng 18 biểu cảm thường
+      if (isTetTheme) {
+        clickClass = 'mascot-click-tet';
+      } else {
+        const sheets = ['mascot-click', 'mascot-click-2'];
+        clickClass = sheets[Math.floor(Math.random() * sheets.length)];
+      }
       const frame = CLICK_FRAMES[Math.floor(Math.random() * CLICK_FRAMES.length)];
       row = frame[0];
       col = frame[1];
