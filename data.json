@@ -11,14 +11,3376 @@
         {
           "id": "smrf3e20iir2lj",
           "name": "Nguyễn Nhật Hạ",
-          "points": 5,
-          "created_at": 1783697420466
+          "points": 159,
+          "created_at": 1783697420466,
+          "streak": 10,
+          "grades": {
+            "hk1": {
+              "hs1": [
+                10,
+                null,
+                null,
+                null
+              ],
+              "hs2": null,
+              "hs3": null
+            },
+            "hk2": {
+              "hs1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "hs2": null,
+              "hs3": null
+            }
+          }
         },
         {
           "id": "smrf3e6kb7mfnq",
           "name": "sa",
-          "points": 0,
-          "created_at": 1783697426364
+          "points": 383,
+          "created_at": 1783697426364,
+          "streak": 70
+        }
+      ],
+      "history": [
+        {
+          "historyId": "1797140329218_9408",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140329218
+        },
+        {
+          "historyId": "1797140337390_4159",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 8,
+          "reason": "",
+          "ts": 1797140337390
+        },
+        {
+          "historyId": "1797140340147_1797",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140340147
+        },
+        {
+          "historyId": "1797140341510_6599",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140341510
+        },
+        {
+          "historyId": "1797140342874_5349",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140342874
+        },
+        {
+          "historyId": "1797140343971_9133",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140343971
+        },
+        {
+          "historyId": "1797140345206_2264",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "",
+          "ts": 1797140345206
+        },
+        {
+          "historyId": "1797140346740_2123",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "",
+          "ts": 1797140346740
+        },
+        {
+          "historyId": "1797140347441_4009",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140347441
+        },
+        {
+          "historyId": "1797140348227_4880",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140348227
+        },
+        {
+          "historyId": "1797140348228_4178",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797140348228
+        },
+        {
+          "historyId": "1797140352753_5021",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140352753
+        },
+        {
+          "historyId": "1797140353850_7133",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 4,
+          "reason": "",
+          "ts": 1797140353850
+        },
+        {
+          "historyId": "1797140355627_9176",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140355627
+        },
+        {
+          "historyId": "1797140356595_6392",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140356595
+        },
+        {
+          "historyId": "1797140357490_6126",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140357490
+        },
+        {
+          "historyId": "1797140358309_205",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140358309
+        },
+        {
+          "historyId": "1797140359254_5707",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140359254
+        },
+        {
+          "historyId": "1797140360136_9308",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140360136
+        },
+        {
+          "historyId": "1797140361018_8410",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140361018
+        },
+        {
+          "historyId": "1797140361813_5060",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140361813
+        },
+        {
+          "historyId": "1797140361814_8849",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "🔥 Thưởng chuỗi x20",
+          "ts": 1797140361814
+        },
+        {
+          "historyId": "1797140381763_5073",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 4,
+          "reason": "",
+          "ts": 1797140381763
+        },
+        {
+          "historyId": "1797140382537_4372",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "",
+          "ts": 1797140382537
+        },
+        {
+          "historyId": "1797140383967_2804",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140383967
+        },
+        {
+          "historyId": "1797140384846_3964",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140384846
+        },
+        {
+          "historyId": "1797140385580_980",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140385580
+        },
+        {
+          "historyId": "1797140386261_6473",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140386261
+        },
+        {
+          "historyId": "1797140387059_5172",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140387059
+        },
+        {
+          "historyId": "1797140387782_7966",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140387782
+        },
+        {
+          "historyId": "1797140388485_3310",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140388485
+        },
+        {
+          "historyId": "1797140389202_8675",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140389202
+        },
+        {
+          "historyId": "1797140389203_6787",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "🔥 Thưởng chuỗi x30",
+          "ts": 1797140389203
+        },
+        {
+          "historyId": "1797140393705_8564",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140393705
+        },
+        {
+          "historyId": "1797140394519_8063",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140394519
+        },
+        {
+          "historyId": "1797140395150_1224",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140395150
+        },
+        {
+          "historyId": "1797140395893_678",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140395893
+        },
+        {
+          "historyId": "1797140396524_5479",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140396524
+        },
+        {
+          "historyId": "1797140397149_47",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140397149
+        },
+        {
+          "historyId": "1797140397885_5637",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140397885
+        },
+        {
+          "historyId": "1797140398552_4757",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140398552
+        },
+        {
+          "historyId": "1797140399265_2645",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140399265
+        },
+        {
+          "historyId": "1797140399870_3928",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140399870
+        },
+        {
+          "historyId": "1797140399871_7202",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 4,
+          "reason": "🔥 Thưởng chuỗi x40",
+          "ts": 1797140399871
+        },
+        {
+          "historyId": "1797140401539_9721",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140401539
+        },
+        {
+          "historyId": "1797140402226_1294",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140402226
+        },
+        {
+          "historyId": "1797140402913_2653",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140402913
+        },
+        {
+          "historyId": "1797140403565_9639",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140403565
+        },
+        {
+          "historyId": "1797140404191_9406",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140404191
+        },
+        {
+          "historyId": "1797140404874_8356",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140404874
+        },
+        {
+          "historyId": "1797140405525_3972",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140405525
+        },
+        {
+          "historyId": "1797140406212_1469",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140406212
+        },
+        {
+          "historyId": "1797140407002_8117",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140407002
+        },
+        {
+          "historyId": "1797140407823_4825",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140407823
+        },
+        {
+          "historyId": "1797140407824_394",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 5,
+          "reason": "🔥 Thưởng chuỗi x50",
+          "ts": 1797140407824
+        },
+        {
+          "historyId": "1797140409544_5598",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140409544
+        },
+        {
+          "historyId": "1797140411043_1103",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 4,
+          "reason": "",
+          "ts": 1797140411043
+        },
+        {
+          "historyId": "1797140412016_893",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140412016
+        },
+        {
+          "historyId": "1797140412738_3608",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140412738
+        },
+        {
+          "historyId": "1797140413441_2454",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140413441
+        },
+        {
+          "historyId": "1797140414149_5625",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140414149
+        },
+        {
+          "historyId": "1797140414837_2545",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140414837
+        },
+        {
+          "historyId": "1797140415505_3829",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140415505
+        },
+        {
+          "historyId": "1797140416350_5804",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140416350
+        },
+        {
+          "historyId": "1797140417120_7440",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140417120
+        },
+        {
+          "historyId": "1797140417121_3855",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 6,
+          "reason": "🔥 Thưởng chuỗi x60",
+          "ts": 1797140417121
+        },
+        {
+          "historyId": "1797140418704_7955",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140418704
+        },
+        {
+          "historyId": "1797140419316_9550",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140419316
+        },
+        {
+          "historyId": "1797140419906_3744",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140419906
+        },
+        {
+          "historyId": "1797140420494_3795",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140420494
+        },
+        {
+          "historyId": "1797140421066_3194",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140421066
+        },
+        {
+          "historyId": "1797140421617_7689",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140421617
+        },
+        {
+          "historyId": "1797140422190_8196",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140422190
+        },
+        {
+          "historyId": "1797140422814_483",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140422814
+        },
+        {
+          "historyId": "1797140423433_9525",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140423433
+        },
+        {
+          "historyId": "1797140423995_4526",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140423995
+        },
+        {
+          "historyId": "1797140423996_5765",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 7,
+          "reason": "🔥 Thưởng chuỗi x70",
+          "ts": 1797140423996
+        },
+        {
+          "historyId": "1797140425991_4241",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140425991
+        },
+        {
+          "historyId": "1797140426554_615",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140426554
+        },
+        {
+          "historyId": "1797140427045_8407",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140427045
+        },
+        {
+          "historyId": "1797140427423_3322",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140427423
+        },
+        {
+          "historyId": "1797140427842_1114",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140427842
+        },
+        {
+          "historyId": "1797140428544_1762",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "",
+          "ts": 1797140428544
+        },
+        {
+          "historyId": "1797140428940_6457",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140428940
+        },
+        {
+          "historyId": "1797140429778_1874",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140429778
+        },
+        {
+          "historyId": "1797140430342_7245",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140430342
+        },
+        {
+          "historyId": "1797140431024_5807",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140431024
+        },
+        {
+          "historyId": "1797140431025_1821",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 8,
+          "reason": "🔥 Thưởng chuỗi x80",
+          "ts": 1797140431025
+        },
+        {
+          "historyId": "1797140433099_6227",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "",
+          "ts": 1797140433099
+        },
+        {
+          "historyId": "1797140433929_5968",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140433929
+        },
+        {
+          "historyId": "1797140434586_4182",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140434586
+        },
+        {
+          "historyId": "1797140435203_5814",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140435203
+        },
+        {
+          "historyId": "1797140435796_6442",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140435796
+        },
+        {
+          "historyId": "1797140436395_6067",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140436395
+        },
+        {
+          "historyId": "1797140436960_4160",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140436960
+        },
+        {
+          "historyId": "1797140437578_9211",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140437578
+        },
+        {
+          "historyId": "1797140438142_9347",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140438142
+        },
+        {
+          "historyId": "1797140438744_8564",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140438744
+        },
+        {
+          "historyId": "1797140438745_3020",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 9,
+          "reason": "🔥 Thưởng chuỗi x90",
+          "ts": 1797140438745
+        },
+        {
+          "historyId": "1797140441085_5241",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140441085
+        },
+        {
+          "historyId": "1797140441682_6274",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140441682
+        },
+        {
+          "historyId": "1797140442224_7827",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140442224
+        },
+        {
+          "historyId": "1797140442636_4690",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140442636
+        },
+        {
+          "historyId": "1797140443083_5483",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140443083
+        },
+        {
+          "historyId": "1797140443873_8749",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "",
+          "ts": 1797140443873
+        },
+        {
+          "historyId": "1797140444266_7856",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140444266
+        },
+        {
+          "historyId": "1797140444752_3075",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140444752
+        },
+        {
+          "historyId": "1797140445427_3039",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140445427
+        },
+        {
+          "historyId": "1797140445927_969",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140445927
+        },
+        {
+          "historyId": "1797140445928_24",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 10,
+          "reason": "🔥 Thưởng chuỗi x100",
+          "ts": 1797140445928
+        },
+        {
+          "historyId": "1797140495435_3854",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 3,
+          "reason": "",
+          "ts": 1797140495435
+        },
+        {
+          "historyId": "1797140497196_270",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 7,
+          "reason": "",
+          "ts": 1797140497196
+        },
+        {
+          "historyId": "1797140498639_3420",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140498639
+        },
+        {
+          "historyId": "1797140501235_6357",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140501235
+        },
+        {
+          "historyId": "1797140502167_7656",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140502167
+        },
+        {
+          "historyId": "1797140502826_4004",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140502826
+        },
+        {
+          "historyId": "1797140503429_8127",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140503429
+        },
+        {
+          "historyId": "1797140504068_1909",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140504068
+        },
+        {
+          "historyId": "1797140504693_9651",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140504693
+        },
+        {
+          "historyId": "1797140505300_3963",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140505300
+        },
+        {
+          "historyId": "1797140505301_4267",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797140505301
+        },
+        {
+          "historyId": "1797140510062_5414",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140510062
+        },
+        {
+          "historyId": "1797140510799_5688",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140510799
+        },
+        {
+          "historyId": "1797140511459_1882",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140511459
+        },
+        {
+          "historyId": "1797140512007_3041",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140512007
+        },
+        {
+          "historyId": "1797140512495_4225",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140512495
+        },
+        {
+          "historyId": "1797140512934_3025",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140512934
+        },
+        {
+          "historyId": "1797140513555_6001",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140513555
+        },
+        {
+          "historyId": "1797140514153_9993",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140514153
+        },
+        {
+          "historyId": "1797140514793_1753",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140514793
+        },
+        {
+          "historyId": "1797140515505_9923",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140515505
+        },
+        {
+          "historyId": "1797140515506_1815",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 2,
+          "reason": "🔥 Thưởng chuỗi x20",
+          "ts": 1797140515506
+        },
+        {
+          "historyId": "1797140526527_4946",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140526527
+        },
+        {
+          "historyId": "1797140527034_6025",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140527034
+        },
+        {
+          "historyId": "1797140527736_4916",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 2,
+          "reason": "",
+          "ts": 1797140527736
+        },
+        {
+          "historyId": "1797140528381_1490",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 2,
+          "reason": "",
+          "ts": 1797140528381
+        },
+        {
+          "historyId": "1797140530140_1189",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 6,
+          "reason": "",
+          "ts": 1797140530140
+        },
+        {
+          "historyId": "1797140531933_8463",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 7,
+          "reason": "",
+          "ts": 1797140531933
+        },
+        {
+          "historyId": "1797140532649_5802",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140532649
+        },
+        {
+          "historyId": "1797140533325_8463",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140533325
+        },
+        {
+          "historyId": "1797140534007_1686",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140534007
+        },
+        {
+          "historyId": "1797140534672_6000",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140534672
+        },
+        {
+          "historyId": "1797140534673_8554",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 3,
+          "reason": "🔥 Thưởng chuỗi x30",
+          "ts": 1797140534673
+        },
+        {
+          "historyId": "1797140543476_4431",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": -1,
+          "reason": "",
+          "ts": 1797140543476
+        },
+        {
+          "historyId": "1797140544626_2756",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": -1,
+          "reason": "",
+          "ts": 1797140544626
+        },
+        {
+          "historyId": "1797140553412_943",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140553412
+        },
+        {
+          "historyId": "1797140554327_4466",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": -1,
+          "reason": "",
+          "ts": 1797140554327
+        },
+        {
+          "historyId": "1797140556248_2047",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "",
+          "ts": 1797140556248
+        },
+        {
+          "historyId": "1797140559234_4771",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140559234
+        },
+        {
+          "historyId": "1797140560040_7619",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140560040
+        },
+        {
+          "historyId": "1797140560808_6334",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": -1,
+          "reason": "",
+          "ts": 1797140560808
+        },
+        {
+          "historyId": "1797140602197_5022",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140602197
+        },
+        {
+          "historyId": "1797140602745_9662",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140602745
+        },
+        {
+          "historyId": "1797140603245_4099",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140603245
+        },
+        {
+          "historyId": "1797140603737_5472",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140603737
+        },
+        {
+          "historyId": "1797140604178_6720",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140604178
+        },
+        {
+          "historyId": "1797140604642_6522",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140604642
+        },
+        {
+          "historyId": "1797140605072_625",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140605072
+        },
+        {
+          "historyId": "1797140605486_6858",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140605486
+        },
+        {
+          "historyId": "1797140605873_8367",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140605873
+        },
+        {
+          "historyId": "1797140606422_1336",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140606422
+        },
+        {
+          "historyId": "1797140606423_308",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797140606423
+        },
+        {
+          "historyId": "1797140610780_3424",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140610780
+        },
+        {
+          "historyId": "1797140611780_8588",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 4,
+          "reason": "",
+          "ts": 1797140611780
+        },
+        {
+          "historyId": "1797140612800_2240",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140612800
+        },
+        {
+          "historyId": "1797140613538_5455",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "",
+          "ts": 1797140613538
+        },
+        {
+          "historyId": "1797140613902_6839",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140613902
+        },
+        {
+          "historyId": "1797140614851_7555",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140614851
+        },
+        {
+          "historyId": "1797140615476_7885",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140615476
+        },
+        {
+          "historyId": "1797140616132_6788",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140616132
+        },
+        {
+          "historyId": "1797140616769_902",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140616769
+        },
+        {
+          "historyId": "1797140617508_5603",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140617508
+        },
+        {
+          "historyId": "1797140617509_5958",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "🔥 Thưởng chuỗi x20",
+          "ts": 1797140617509
+        },
+        {
+          "historyId": "1797140889728_5781",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": -1,
+          "reason": "",
+          "ts": 1797140889728
+        },
+        {
+          "historyId": "1797140890401_6779",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140890401
+        },
+        {
+          "historyId": "1797140891804_9279",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140891804
+        },
+        {
+          "historyId": "1797140892478_545",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140892478
+        },
+        {
+          "historyId": "1797140893123_4570",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140893123
+        },
+        {
+          "historyId": "1797140893687_1268",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140893687
+        },
+        {
+          "historyId": "1797140894248_3642",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140894248
+        },
+        {
+          "historyId": "1797140894846_7412",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140894846
+        },
+        {
+          "historyId": "1797140895332_4678",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140895332
+        },
+        {
+          "historyId": "1797140895824_6099",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140895824
+        },
+        {
+          "historyId": "1797140896261_6372",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140896261
+        },
+        {
+          "historyId": "1797140896262_6030",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797140896262
+        },
+        {
+          "historyId": "1797140898505_1660",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140898505
+        },
+        {
+          "historyId": "1797140899015_2759",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140899015
+        },
+        {
+          "historyId": "1797140899456_885",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140899456
+        },
+        {
+          "historyId": "1797140899845_3575",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140899845
+        },
+        {
+          "historyId": "1797140900234_5867",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140900234
+        },
+        {
+          "historyId": "1797140900672_4086",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140900672
+        },
+        {
+          "historyId": "1797140901652_915",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "",
+          "ts": 1797140901652
+        },
+        {
+          "historyId": "1797140902824_6614",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140902824
+        },
+        {
+          "historyId": "1797140903248_161",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140903248
+        },
+        {
+          "historyId": "1797140903793_8815",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140903793
+        },
+        {
+          "historyId": "1797140903794_9848",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "🔥 Thưởng chuỗi x20",
+          "ts": 1797140903794
+        },
+        {
+          "historyId": "1797140905808_1411",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140905808
+        },
+        {
+          "historyId": "1797140906181_6206",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140906181
+        },
+        {
+          "historyId": "1797140906880_8202",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "",
+          "ts": 1797140906880
+        },
+        {
+          "historyId": "1797140907255_6247",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140907255
+        },
+        {
+          "historyId": "1797140907880_7866",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140907880
+        },
+        {
+          "historyId": "1797140908300_1299",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140908300
+        },
+        {
+          "historyId": "1797140908739_3011",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140908739
+        },
+        {
+          "historyId": "1797140909136_2177",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140909136
+        },
+        {
+          "historyId": "1797140909544_167",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140909544
+        },
+        {
+          "historyId": "1797140909962_8382",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140909962
+        },
+        {
+          "historyId": "1797140909963_5714",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "🔥 Thưởng chuỗi x30",
+          "ts": 1797140909963
+        },
+        {
+          "historyId": "1797140914053_7191",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": -2,
+          "reason": "",
+          "ts": 1797140914053
+        },
+        {
+          "historyId": "1797140914878_1574",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140914878
+        },
+        {
+          "historyId": "1797140996974_7719",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140996974
+        },
+        {
+          "historyId": "1797140998010_3611",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140998010
+        },
+        {
+          "historyId": "1797140998646_9509",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140998646
+        },
+        {
+          "historyId": "1797140999229_5405",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797140999229
+        },
+        {
+          "historyId": "1797141000007_4452",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141000007
+        },
+        {
+          "historyId": "1797141000756_9141",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141000756
+        },
+        {
+          "historyId": "1797141001441_132",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141001441
+        },
+        {
+          "historyId": "1797141002144_8816",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141002144
+        },
+        {
+          "historyId": "1797141002893_3022",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141002893
+        },
+        {
+          "historyId": "1797141002894_7803",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797141002894
+        },
+        {
+          "historyId": "1797141038451_6863",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": -1,
+          "reason": "",
+          "ts": 1797141038451
+        },
+        {
+          "historyId": "1797141040002_2198",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141040002
+        },
+        {
+          "historyId": "1797141058758_7914",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141058758
+        },
+        {
+          "historyId": "1797141059756_9610",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141059756
+        },
+        {
+          "historyId": "1797141064053_3103",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "",
+          "ts": 1797141064053
+        },
+        {
+          "historyId": "1797141064656_8811",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141064656
+        },
+        {
+          "historyId": "1797141065253_1868",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141065253
+        },
+        {
+          "historyId": "1797141065915_6682",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141065915
+        },
+        {
+          "historyId": "1797141066497_6694",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141066497
+        },
+        {
+          "historyId": "1797141067059_8145",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141067059
+        },
+        {
+          "historyId": "1797141067663_6981",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141067663
+        },
+        {
+          "historyId": "1797141068287_6169",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141068287
+        },
+        {
+          "historyId": "1797141068836_7581",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141068836
+        },
+        {
+          "historyId": "1797141068837_1963",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797141068837
+        },
+        {
+          "historyId": "1797141073047_3409",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141073047
+        },
+        {
+          "historyId": "1797141074074_1699",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "",
+          "ts": 1797141074074
+        },
+        {
+          "historyId": "1797141075566_6528",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141075566
+        },
+        {
+          "historyId": "1797141075967_470",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141075967
+        },
+        {
+          "historyId": "1797141076733_249",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141076733
+        },
+        {
+          "historyId": "1797141077303_2828",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141077303
+        },
+        {
+          "historyId": "1797141077920_5976",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141077920
+        },
+        {
+          "historyId": "1797141078460_4084",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141078460
+        },
+        {
+          "historyId": "1797141078851_3292",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141078851
+        },
+        {
+          "historyId": "1797141079447_6267",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141079447
+        },
+        {
+          "historyId": "1797141079448_5472",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "🔥 Thưởng chuỗi x20",
+          "ts": 1797141079448
+        },
+        {
+          "historyId": "1797141084016_5072",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141084016
+        },
+        {
+          "historyId": "1797141084700_3963",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141084700
+        },
+        {
+          "historyId": "1797141085135_5345",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141085135
+        },
+        {
+          "historyId": "1797141085645_8032",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141085645
+        },
+        {
+          "historyId": "1797141086087_9356",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141086087
+        },
+        {
+          "historyId": "1797141086609_944",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141086609
+        },
+        {
+          "historyId": "1797141087162_5057",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141087162
+        },
+        {
+          "historyId": "1797141087685_140",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141087685
+        },
+        {
+          "historyId": "1797141088283_6250",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141088283
+        },
+        {
+          "historyId": "1797141088770_9892",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141088770
+        },
+        {
+          "historyId": "1797141088771_1102",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 3,
+          "reason": "🔥 Thưởng chuỗi x30",
+          "ts": 1797141088771
+        },
+        {
+          "historyId": "1797141104847_1306",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141104847
+        },
+        {
+          "historyId": "1797141105381_6048",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141105381
+        },
+        {
+          "historyId": "1797141105800_6808",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141105800
+        },
+        {
+          "historyId": "1797141106709_3922",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 3,
+          "reason": "",
+          "ts": 1797141106709
+        },
+        {
+          "historyId": "1797141107276_7928",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141107276
+        },
+        {
+          "historyId": "1797141107984_6395",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 2,
+          "reason": "",
+          "ts": 1797141107984
+        },
+        {
+          "historyId": "1797141108361_4883",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141108361
+        },
+        {
+          "historyId": "1797141109074_9300",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141109074
+        },
+        {
+          "historyId": "1797141109075_5371",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797141109075
+        },
+        {
+          "historyId": "1797141168844_1261",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141168844
+        },
+        {
+          "historyId": "1797141169806_636",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141169806
+        },
+        {
+          "historyId": "1797141170663_1264",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141170663
+        },
+        {
+          "historyId": "1797141173040_3481",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 11,
+          "reason": "",
+          "ts": 1797141173040
+        },
+        {
+          "historyId": "1797141193101_1272",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141193101
+        },
+        {
+          "historyId": "1797141193802_9894",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141193802
+        },
+        {
+          "historyId": "1797141194351_751",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141194351
+        },
+        {
+          "historyId": "1797141194879_4150",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141194879
+        },
+        {
+          "historyId": "1797141195414_2892",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141195414
+        },
+        {
+          "historyId": "1797141195970_8497",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141195970
+        },
+        {
+          "historyId": "1797141196488_7040",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141196488
+        },
+        {
+          "historyId": "1797141197103_4845",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141197103
+        },
+        {
+          "historyId": "1797141197595_6561",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141197595
+        },
+        {
+          "historyId": "1797141198252_7512",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141198252
+        },
+        {
+          "historyId": "1797141198253_1382",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 2,
+          "reason": "🔥 Thưởng chuỗi x20",
+          "ts": 1797141198253
+        },
+        {
+          "historyId": "1797141206254_6264",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141206254
+        },
+        {
+          "historyId": "1797141208262_353",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 8,
+          "reason": "",
+          "ts": 1797141208262
+        },
+        {
+          "historyId": "1797141209935_1381",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 5,
+          "reason": "",
+          "ts": 1797141209935
+        },
+        {
+          "historyId": "1797141210748_9325",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141210748
+        },
+        {
+          "historyId": "1797141211894_9594",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141211894
+        },
+        {
+          "historyId": "1797141213365_684",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141213365
+        },
+        {
+          "historyId": "1797141213366_344",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 4,
+          "reason": "🔥 Thưởng chuỗi x40",
+          "ts": 1797141213366
+        },
+        {
+          "historyId": "1797141223086_7093",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": -4,
+          "reason": "",
+          "ts": 1797141223086
+        },
+        {
+          "historyId": "1797141224112_7731",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141224112
+        },
+        {
+          "historyId": "1797141236123_4663",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141236123
+        },
+        {
+          "historyId": "1797141237024_1838",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141237024
+        },
+        {
+          "historyId": "1797141240292_1212",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 14,
+          "reason": "",
+          "ts": 1797141240292
+        },
+        {
+          "historyId": "1797141241606_2876",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141241606
+        },
+        {
+          "historyId": "1797141242732_414",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141242732
+        },
+        {
+          "historyId": "1797141243662_8933",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141243662
+        },
+        {
+          "historyId": "1797141244453_5919",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141244453
+        },
+        {
+          "historyId": "1797141245081_4542",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141245081
+        },
+        {
+          "historyId": "1797141245710_6965",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141245710
+        },
+        {
+          "historyId": "1797141245711_1015",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797141245711
+        },
+        {
+          "historyId": "1797141249889_705",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141249889
+        },
+        {
+          "historyId": "1797141250593_4889",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141250593
+        },
+        {
+          "historyId": "1797141251135_5780",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141251135
+        },
+        {
+          "historyId": "1797141251663_3001",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141251663
+        },
+        {
+          "historyId": "1797141252916_4492",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 6,
+          "reason": "",
+          "ts": 1797141252916
+        },
+        {
+          "historyId": "1797141340838_7362",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": -1,
+          "reason": "",
+          "ts": 1797141340838
+        },
+        {
+          "historyId": "1797141341921_6329",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141341921
+        },
+        {
+          "historyId": "1797141343729_2216",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141343729
+        },
+        {
+          "historyId": "1797141344899_6826",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141344899
+        },
+        {
+          "historyId": "1797141346157_3179",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141346157
+        },
+        {
+          "historyId": "1797141347232_3766",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141347232
+        },
+        {
+          "historyId": "1797141348122_4083",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141348122
+        },
+        {
+          "historyId": "1797141348990_9769",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141348990
+        },
+        {
+          "historyId": "1797141349897_4700",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141349897
+        },
+        {
+          "historyId": "1797141350760_6384",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141350760
+        },
+        {
+          "historyId": "1797141351725_7792",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141351725
+        },
+        {
+          "historyId": "1797141351726_1439",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797141351726
+        },
+        {
+          "historyId": "1797141355384_9588",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141355384
+        },
+        {
+          "historyId": "1797141356100_4672",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141356100
+        },
+        {
+          "historyId": "1797141356632_1808",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141356632
+        },
+        {
+          "historyId": "1797141357266_2153",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141357266
+        },
+        {
+          "historyId": "1797141358370_4722",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 4,
+          "reason": "",
+          "ts": 1797141358370
+        },
+        {
+          "historyId": "1797141358893_9849",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141358893
+        },
+        {
+          "historyId": "1797141359425_1154",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141359425
+        },
+        {
+          "historyId": "1797141360117_1588",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141360117
+        },
+        {
+          "historyId": "1797141360729_489",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141360729
+        },
+        {
+          "historyId": "1797141361318_8518",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141361318
+        },
+        {
+          "historyId": "1797141361319_2020",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 2,
+          "reason": "🔥 Thưởng chuỗi x20",
+          "ts": 1797141361319
+        },
+        {
+          "historyId": "1797141365170_3726",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141365170
+        },
+        {
+          "historyId": "1797141365843_667",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141365843
+        },
+        {
+          "historyId": "1797141366530_5801",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141366530
+        },
+        {
+          "historyId": "1797141367091_30",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141367091
+        },
+        {
+          "historyId": "1797141367813_9597",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141367813
+        },
+        {
+          "historyId": "1797141368422_5224",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141368422
+        },
+        {
+          "historyId": "1797141369120_3448",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141369120
+        },
+        {
+          "historyId": "1797141369796_9463",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141369796
+        },
+        {
+          "historyId": "1797141370488_3683",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141370488
+        },
+        {
+          "historyId": "1797141371169_4640",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141371169
+        },
+        {
+          "historyId": "1797141371170_5422",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 3,
+          "reason": "🔥 Thưởng chuỗi x30",
+          "ts": 1797141371170
+        },
+        {
+          "historyId": "1797141471915_6273",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": -1,
+          "reason": "",
+          "ts": 1797141471915
+        },
+        {
+          "historyId": "1797141472978_5347",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141472978
+        },
+        {
+          "historyId": "1797141473733_7969",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141473733
+        },
+        {
+          "historyId": "1797141474278_1198",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141474278
+        },
+        {
+          "historyId": "1797141474860_4839",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141474860
+        },
+        {
+          "historyId": "1797141475323_2816",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141475323
+        },
+        {
+          "historyId": "1797141475857_5904",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141475857
+        },
+        {
+          "historyId": "1797141476391_8691",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141476391
+        },
+        {
+          "historyId": "1797141476913_655",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141476913
+        },
+        {
+          "historyId": "1797141477519_1840",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141477519
+        },
+        {
+          "historyId": "1797141478202_7962",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141478202
+        },
+        {
+          "historyId": "1797141478203_5320",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797141478203
+        },
+        {
+          "historyId": "1797141483053_6381",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141483053
+        },
+        {
+          "historyId": "1797141483683_6831",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141483683
+        },
+        {
+          "historyId": "1797141484239_1803",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141484239
+        },
+        {
+          "historyId": "1797141484760_6683",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141484760
+        },
+        {
+          "historyId": "1797141485351_6308",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141485351
+        },
+        {
+          "historyId": "1797141485794_7523",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141485794
+        },
+        {
+          "historyId": "1797141486377_5205",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141486377
+        },
+        {
+          "historyId": "1797141486891_316",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141486891
+        },
+        {
+          "historyId": "1797141487704_450",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141487704
+        },
+        {
+          "historyId": "1797141488591_2405",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141488591
+        },
+        {
+          "historyId": "1797141488592_8695",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 2,
+          "reason": "🔥 Thưởng chuỗi x20",
+          "ts": 1797141488592
+        },
+        {
+          "historyId": "1797141493273_5673",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141493273
+        },
+        {
+          "historyId": "1797141493907_5596",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141493907
+        },
+        {
+          "historyId": "1797141494419_6365",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141494419
+        },
+        {
+          "historyId": "1797141495009_9057",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141495009
+        },
+        {
+          "historyId": "1797141495529_777",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141495529
+        },
+        {
+          "historyId": "1797141496093_3367",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141496093
+        },
+        {
+          "historyId": "1797141496709_9216",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141496709
+        },
+        {
+          "historyId": "1797141497298_5106",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141497298
+        },
+        {
+          "historyId": "1797141497975_2694",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141497975
+        },
+        {
+          "historyId": "1797141498461_390",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141498461
+        },
+        {
+          "historyId": "1797141498462_2172",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 5,
+          "reason": "🔥 Thưởng chuỗi x50",
+          "ts": 1797141498462
+        },
+        {
+          "historyId": "1797141502051_7617",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141502051
+        },
+        {
+          "historyId": "1797141503233_711",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141503233
+        },
+        {
+          "historyId": "1797141503850_4862",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141503850
+        },
+        {
+          "historyId": "1797141504776_5355",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141504776
+        },
+        {
+          "historyId": "1797141505359_6328",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141505359
+        },
+        {
+          "historyId": "1797141506139_2646",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141506139
+        },
+        {
+          "historyId": "1797141507171_7675",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141507171
+        },
+        {
+          "historyId": "1797141509836_3079",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141509836
+        },
+        {
+          "historyId": "1797141510735_2402",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141510735
+        },
+        {
+          "historyId": "1797141511184_1606",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141511184
+        },
+        {
+          "historyId": "1797141511185_2400",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 3,
+          "reason": "🔥 Thưởng chuỗi x30",
+          "ts": 1797141511185
+        },
+        {
+          "historyId": "1797141538158_1912",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141538158
+        },
+        {
+          "historyId": "1797141538754_7310",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141538754
+        },
+        {
+          "historyId": "1797141539326_8131",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141539326
+        },
+        {
+          "historyId": "1797141539976_3763",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141539976
+        },
+        {
+          "historyId": "1797141540496_6406",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141540496
+        },
+        {
+          "historyId": "1797141541105_1025",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141541105
+        },
+        {
+          "historyId": "1797141541651_1623",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141541651
+        },
+        {
+          "historyId": "1797141542241_6354",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141542241
+        },
+        {
+          "historyId": "1797141542784_825",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141542784
+        },
+        {
+          "historyId": "1797141543487_6044",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797141543487
+        },
+        {
+          "historyId": "1797141543488_3302",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 6,
+          "reason": "🔥 Thưởng chuỗi x60",
+          "ts": 1797141543488
+        },
+        {
+          "historyId": "1797145499160_5180",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": -1,
+          "reason": "",
+          "ts": 1797145499160
+        },
+        {
+          "historyId": "1797145500015_6026",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145500015
+        },
+        {
+          "historyId": "1797145501617_3254",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 5,
+          "reason": "",
+          "ts": 1797145501617
+        },
+        {
+          "historyId": "1797145503952_8086",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145503952
+        },
+        {
+          "historyId": "1797145504605_248",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145504605
+        },
+        {
+          "historyId": "1797145506050_2652",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145506050
+        },
+        {
+          "historyId": "1797145506653_6236",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145506653
+        },
+        {
+          "historyId": "1797145507195_15",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145507195
+        },
+        {
+          "historyId": "1797145507730_5934",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145507730
+        },
+        {
+          "historyId": "1797145508818_6945",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145508818
+        },
+        {
+          "historyId": "1797145509388_366",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "",
+          "ts": 1797145509388
+        },
+        {
+          "historyId": "1797145509389_7714",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": 1,
+          "reason": "🔥 Thưởng chuỗi x10",
+          "ts": 1797145509389
+        },
+        {
+          "historyId": "1797778486638_1863",
+          "studentId": "smrf3e20iir2lj",
+          "studentName": "Nguyễn Nhật Hạ",
+          "change": -45,
+          "reason": "Giáo viên đổi điểm",
+          "ts": 1797778486638
+        },
+        {
+          "historyId": "1797778504687_1455",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797778504687
+        },
+        {
+          "historyId": "1797778505061_1065",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797778505061
+        },
+        {
+          "historyId": "1797778505450_5433",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797778505450
+        },
+        {
+          "historyId": "1797778507047_2030",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 5,
+          "reason": "",
+          "ts": 1797778507047
+        },
+        {
+          "historyId": "1797778507726_7086",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 2,
+          "reason": "",
+          "ts": 1797778507726
+        },
+        {
+          "historyId": "1797778508741_2194",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797778508741
+        },
+        {
+          "historyId": "1797778509686_2715",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797778509686
+        },
+        {
+          "historyId": "1797778510430_9789",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797778510430
+        },
+        {
+          "historyId": "1797778511110_4770",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797778511110
+        },
+        {
+          "historyId": "1797778511775_390",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 1,
+          "reason": "",
+          "ts": 1797778511775
+        },
+        {
+          "historyId": "1797778511776_821",
+          "studentId": "smrf3e6kb7mfnq",
+          "studentName": "sa",
+          "change": 7,
+          "reason": "🔥 Thưởng chuỗi x70",
+          "ts": 1797778511776
         }
       ]
     },

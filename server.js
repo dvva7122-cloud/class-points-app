@@ -520,7 +520,7 @@ app.post('/api/classes/:classId/students', requireAdmin, async (req, res) => {
 
   try {
     const classesColl = db.getClassesCollection();
-    const newStudent = { id: generateId('s'), name: validName, code: code, dob: dob, points: 0, created_at: Date.now() };
+    const newStudent = { id: generateId('s'), name: validName, code: code, dob: dob, points: 0, streak: 0, created_at: Date.now() };
 
     // Tự động tạo passwordHash từ mã HS + ngày sinh (nếu có cả 2)
     if (code && dob) {
@@ -573,6 +573,7 @@ app.post('/api/classes/:classId/students/bulk', requireAdmin, async (req, res) =
       code: rawCode,
       dob: rawDob,
       points: 0,
+      streak: 0,
       passwordHash: passwordHash,
       grades: rawGrades,
       created_at: Date.now()
@@ -1029,36 +1030,58 @@ app.patch('/api/classes/:classId/students/:studentId/points', requireAdmin, asyn
   try {
     const classesColl = db.getClassesCollection();
 
-    // Tìm tên học sinh trong DB nếu client không truyền lên
-    let studentName = reqStudentName;
-    if (!studentName) {
-      const existingClass = await classesColl.findOne(
-        { id: classId, 'students.id': studentId },
-        { projection: { 'students.$': 1 } }
-      );
-      if (existingClass && existingClass.students && existingClass.students[0]) {
-        studentName = existingClass.students[0].name || 'Học sinh';
-      } else {
-        studentName = 'Học sinh';
-      }
+    // Lấy thông tin học sinh (tên & chuỗi hiện tại) với projection tối giản
+    const existingClass = await classesColl.findOne(
+      { id: classId, 'students.id': studentId },
+      { projection: { 'students.$': 1 } }
+    );
+    const existingStudent = existingClass && existingClass.students && existingClass.students[0];
+    if (!existingStudent) {
+      return res.status(404).json({ error: 'Không tìm thấy học sinh.' });
     }
 
+    const studentName = reqStudentName || existingStudent.name || 'Học sinh';
+    const currentStreak = (typeof existingStudent.streak === 'number' && existingStudent.streak > 0)
+      ? existingStudent.streak
+      : 0;
+
+    // Tính chuỗi mới: cộng -> +1 chuỗi (mỗi mốc 10 thưởng +1, 20 thưởng +2, 30 thưởng +3...); trừ -> reset về 0
+    const newStreak = change > 0 ? currentStreak + 1 : 0;
+    const streakBonus = (change > 0 && newStreak % 10 === 0) ? Math.floor(newStreak / 10) : 0;
+    const totalPointsDelta = change + streakBonus;
+
+    const now = Date.now();
     const historyEntry = {
-      historyId: Date.now().toString() + '_' + Math.floor(Math.random() * 10000),
+      historyId: now.toString() + '_' + Math.floor(Math.random() * 10000),
       studentId,
       studentName,
       change,
       reason: '',
-      ts: Date.now()
+      ts: now
     };
+
+    const historyEntries = [historyEntry];
+    let bonusHistoryEntry = null;
+    if (streakBonus > 0) {
+      bonusHistoryEntry = {
+        historyId: (now + 1).toString() + '_' + Math.floor(Math.random() * 10000),
+        studentId,
+        studentName,
+        change: streakBonus,
+        reason: `🔥 Thưởng chuỗi x${newStreak}`,
+        ts: now + 1
+      };
+      historyEntries.push(bonusHistoryEntry);
+    }
 
     // Dùng $inc nguyên tử để chống Race Condition khi cộng điểm dồn dập
     // Dùng projection chỉ lấy đúng học sinh vừa cập nhật (tránh tải toàn bộ ảnh/history từ MongoDB)
     const result = await classesColl.findOneAndUpdate(
       { id: classId, 'students.id': studentId },
       { 
-        $inc: { 'students.$.points': change },
-        $push: { history: historyEntry }
+        $inc: { 'students.$.points': totalPointsDelta },
+        $set: { 'students.$.streak': newStreak },
+        $push: { history: { $each: historyEntries } }
       },
       {
         returnDocument: 'after',
@@ -1074,12 +1097,20 @@ app.patch('/api/classes/:classId/students/:studentId/points', requireAdmin, asyn
 
     const updatedStudent = doc.students && doc.students.find(s => s.id === studentId);
     const finalPoints = updatedStudent ? updatedStudent.points : 0;
+    const finalStreak = (updatedStudent && typeof updatedStudent.streak === 'number') ? updatedStudent.streak : newStreak;
 
     // Không broadcast lại cho người vừa ấn cộng điểm (họ đã cập nhật giao diện ngay lập tức)
     // Giúp loại bỏ hoàn toàn hiện tượng nghẽn tải lại dữ liệu vòng lặp
     const senderClientId = req.headers['x-client-id'] || null;
     broadcast({ type: 'DATA_CHANGED' }, senderClientId);
-    res.json({ id: studentId, points: finalPoints, historyEntry });
+    res.json({
+      id: studentId,
+      points: finalPoints,
+      streak: finalStreak,
+      streakBonus,
+      historyEntry,
+      bonusHistoryEntry
+    });
   } catch (err) {
     res.status(500).json({ error: 'Lỗi server: ' + err.message });
   }

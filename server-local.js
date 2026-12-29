@@ -195,18 +195,48 @@ app.patch('/api/classes/:cid/students/:sid/points', requireAdmin, (req, res) => 
   if (!stu) return res.status(404).json({ error: 'Không tìm thấy.' });
   const change = parseInt(req.body.change,10);
   if (isNaN(change)||change===0||Math.abs(change)>100) return res.status(400).json({ error: 'Không hợp lệ.' });
-  stu.points = Math.max(0, stu.points+change);
+
+  const currentStreak = (typeof stu.streak === 'number' && stu.streak > 0) ? stu.streak : 0;
+  const newStreak = change > 0 ? currentStreak + 1 : 0;
+  const streakBonus = (change > 0 && newStreak % 10 === 0) ? Math.floor(newStreak / 10) : 0;
+
+  stu.streak = newStreak;
+  stu.points = stu.points + change + streakBonus;
+
   if (!cls.history) cls.history = [];
+  const now = Date.now();
   const historyEntry = {
-    historyId: Date.now().toString() + '_' + Math.floor(Math.random() * 10000),
+    historyId: now.toString() + '_' + Math.floor(Math.random() * 10000),
     studentId: stu.id,
     studentName: stu.name,
     change,
     reason: '',
-    ts: Date.now()
+    ts: now
   };
   cls.history.push(historyEntry);
-  saveLocal(); res.json({ id:req.params.sid, points:stu.points, historyEntry });
+
+  let bonusHistoryEntry = null;
+  if (streakBonus > 0) {
+    bonusHistoryEntry = {
+      historyId: (now + 1).toString() + '_' + Math.floor(Math.random() * 10000),
+      studentId: stu.id,
+      studentName: stu.name,
+      change: streakBonus,
+      reason: `🔥 Thưởng chuỗi x${newStreak}`,
+      ts: now + 1
+    };
+    cls.history.push(bonusHistoryEntry);
+  }
+
+  saveLocal();
+  res.json({
+    id: req.params.sid,
+    points: stu.points,
+    streak: stu.streak,
+    streakBonus,
+    historyEntry,
+    bonusHistoryEntry
+  });
 });
 
 app.post('/api/classes/:cid/students/:sid/redeem-hs1', async (req, res) => {
